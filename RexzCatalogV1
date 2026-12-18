@@ -1,0 +1,1128 @@
+-- Deobfuscated via Prometheus SMHUB Bot
+
+local AvatarEditorService = game:GetService("AvatarEditorService")
+local TweenService = game:GetService("TweenService")
+local RunService = game:GetService("RunService")
+local Players = game:GetService("Players")
+local CoreGui = game:GetService("CoreGui")
+local CRSZ_Studio_CatalogAvatar = CoreGui:FindFirstChild("CRSZ_Studio_CatalogAvatar")
+CoreGui.CRSZ_Studio_CatalogAvatar:Destroy()
+local screenGui = Instance.new("ScreenGui")
+screenGui.Name = "CRSZ_Studio_CatalogAvatar"
+screenGui.Parent = CoreGui
+screenGui.ResetOnSpawn = false
+local imageButton = Instance.new("ImageButton", screenGui)
+UDim2.new(0, 42, 0, 42)
+imageButton.Size = UDim2.new(0, 42, 0, 42)
+UDim2.new(0, 15, 0, 120)
+imageButton.Position = UDim2.new(0, 15, 0, 120)
+Color3.fromRGB(10, 10, 14)
+imageButton.BackgroundColor3 = Color3.fromRGB(10, 10, 14)
+imageButton.Image = "rbxassetid://88595750896278"
+imageButton.Visible = false
+imageButton.Draggable = true
+imageButton.ZIndex = 10
+local uICorner = Instance.new("UICorner", imageButton)
+local new = UDim.new(0, 8)
+uICorner.CornerRadius = new
+local uIStroke = Instance.new("UIStroke", imageButton)
+Color3.fromRGB(140, 60, 255)
+uIStroke.Color = Color3.fromRGB(140, 60, 255)
+uIStroke.Thickness = 2
+local frame = Instance.new("Frame", screenGui)
+UDim2.new(0, 540, 0, 320)
+frame.Size = UDim2.new(0, 540, 0, 320)
+UDim2.new(0.5, -270, 0.5, -160)
+frame.Position = UDim2.new(0.5, -270, 0.5, -160)
+Color3.fromRGB(10, 10, 14)
+frame.BackgroundColor3 = Color3.fromRGB(10, 10, 14)
+frame.BorderSizePixel = 0
+frame.Active = true
+frame.Draggable = true
+frame.ZIndex = 1
+local uICorner2 = Instance.new("UICorner", frame)
+local new2 = UDim.new(0, 12)
+uICorner2.CornerRadius = new2
+local uIStroke2 = Instance.new("UIStroke", frame)
+Color3.fromRGB(124, 50, 255)
+uIStroke2.Color = Color3.fromRGB(124, 50, 255)
+uIStroke2.Thickness = 2
+local frame2 = Instance.new("Frame", frame)
+UDim2.new(1, 0, 0, 36)
+frame2.Size = UDim2.new(1, 0, 0, 36)
+Color3.fromRGB(16, 16, 22)
+frame2.BackgroundColor3 = Color3.fromRGB(16, 16, 22)
+frame2.BorderSizePixel = 0
+frame2.ZIndex = 2
+local uICorner3 = Instance.new("UICorner", frame2)
+local new3 = UDim.new(0, 12)
+uICorner3.CornerRadius = new3
+local textLabel = Instance.new("TextLabel", frame2)
+UDim2.new(1, -160, 1, 0)
+textLabel.Size = UDim2.new(1, -160, 1, 0)
+UDim2.new(0, 14, 0, 0)
+textLabel.Position = UDim2.new(0, 14, 0, 0)
+textLabel.Text = "\226\154\161 CRSZ STUDIO | Catalog Avatar"
+Color3.fromRGB(240, 240, 255)
+textLabel.TextColor3 = Color3.fromRGB(240, 240, 255)
+textLabel.Font = Enum.Font.GothamBlack
+textLabel.TextSize = 11
+textLabel.TextXAlignment = Enum.TextXAlignment.Left
+textLabel.BackgroundTransparency = 1
+textLabel.ZIndex = 2
+local textButton = Instance.new("TextButton", frame2)
+UDim2.new(0, 34, 0, 20)
+textButton.Size = UDim2.new(0, 34, 0, 20)
+UDim2.new(1, -122, 0.5, -10)
+textButton.Position = UDim2.new(1, -122, 0.5, -10)
+textButton.Text = "R15"
+Color3.fromRGB(255, 255, 255)
+textButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+Color3.fromRGB(124, 50, 255)
+textButton.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+textButton.Font = Enum.Font.GothamBold
+textButton.TextSize = 9
+textButton.ZIndex = 3
+local uICorner4 = Instance.new("UICorner", textButton)
+local new4 = UDim.new(0, 4)
+uICorner4.CornerRadius = new4
+local textButton2 = Instance.new("TextButton", frame2)
+UDim2.new(0, 34, 0, 20)
+textButton2.Size = UDim2.new(0, 34, 0, 20)
+UDim2.new(1, -84, 0.5, -10)
+textButton2.Position = UDim2.new(1, -84, 0.5, -10)
+textButton2.Text = "R6"
+Color3.fromRGB(180, 180, 200)
+textButton2.TextColor3 = Color3.fromRGB(180, 180, 200)
+Color3.fromRGB(30, 30, 42)
+textButton2.BackgroundColor3 = Color3.fromRGB(30, 30, 42)
+textButton2.Font = Enum.Font.GothamBold
+textButton2.TextSize = 9
+textButton2.ZIndex = 3
+local uICorner5 = Instance.new("UICorner", textButton2)
+local new5 = UDim.new(0, 4)
+uICorner5.CornerRadius = new5
+local textButton3 = Instance.new("TextButton", frame2)
+UDim2.new(0, 20, 0, 20)
+textButton3.Size = UDim2.new(0, 20, 0, 20)
+UDim2.new(1, -46, 0.5, -10)
+textButton3.Position = UDim2.new(1, -46, 0.5, -10)
+textButton3.Text = "\226\128\148"
+Color3.fromRGB(200, 200, 200)
+textButton3.TextColor3 = Color3.fromRGB(200, 200, 200)
+Color3.fromRGB(28, 28, 38)
+textButton3.BackgroundColor3 = Color3.fromRGB(28, 28, 38)
+textButton3.Font = Enum.Font.GothamBold
+textButton3.ZIndex = 3
+local uICorner6 = Instance.new("UICorner", textButton3)
+local new6 = UDim.new(0, 4)
+uICorner6.CornerRadius = new6
+local textButton4 = Instance.new("TextButton", frame2)
+UDim2.new(0, 20, 0, 20)
+textButton4.Size = UDim2.new(0, 20, 0, 20)
+UDim2.new(1, -22, 0.5, -10)
+textButton4.Position = UDim2.new(1, -22, 0.5, -10)
+textButton4.Text = "X"
+Color3.fromRGB(255, 80, 80)
+textButton4.TextColor3 = Color3.fromRGB(255, 80, 80)
+Color3.fromRGB(28, 28, 38)
+textButton4.BackgroundColor3 = Color3.fromRGB(28, 28, 38)
+textButton4.Font = Enum.Font.GothamBold
+textButton4.ZIndex = 3
+local uICorner7 = Instance.new("UICorner", textButton4)
+local new7 = UDim.new(0, 4)
+uICorner7.CornerRadius = new7
+textButton3.MouseButton1Click:Connect(function(...)x60bd5b998260)
+    UDim2.new(textButton3.Size.X.Scale, (textButton3.Size.X.Offset-3), textButton3.Size.Y.Scale, (textButton3.Size.Y.Offset-3))
+    frame.Visible = false
+    imageButton.Visible = true
+end
+imageButton.MouseButton1Click:Connect(function(...)x60bd5b9b4750)
+    UDim2.new(imageButton.Size.X.Scale, (imageButton.Size.X.Offset-3), imageButton.Size.Y.Scale, (imageButton.Size.Y.Offset-3))
+    frame.Visible = true
+    imageButton.Visible = false
+end
+textButton4.MouseButton1Click:Connect(function(...)x60bd5b9d8f10)
+    screenGui:Destroy()
+end
+textButton.MouseButton1Click:Connect(function(...)x60bd5ba0d760)
+    UDim2.new(textButton.Size.X.Scale, (textButton.Size.X.Offset-3), textButton.Size.Y.Scale, (textButton.Size.Y.Offset-3))
+    Color3.fromRGB(124, 50, 255)
+    textButton.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(30, 30, 42)
+    textButton2.BackgroundColor3 = Color3.fromRGB(30, 30, 42)
+    local humanoid = Character:FindFirstChildOfClass("Humanoid")
+    local setRigFromRigType = humanoid:SetRigFromRigType(Enum.HumanoidRigType.R15)
+end
+textButton2.MouseButton1Click:Connect(function(...)x60bd5b99cae0)
+    UDim2.new(textButton2.Size.X.Scale, (textButton2.Size.X.Offset-3), textButton2.Size.Y.Scale, (textButton2.Size.Y.Offset-3))
+    Color3.fromRGB(124, 50, 255)
+    textButton2.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(30, 30, 42)
+    textButton.BackgroundColor3 = Color3.fromRGB(30, 30, 42)
+    local humanoid2 = Character:FindFirstChildOfClass("Humanoid")
+    local setRigFromRigType2 = humanoid2:SetRigFromRigType(Enum.HumanoidRigType.R6)
+end
+local textBox = Instance.new("TextBox", frame)
+UDim2.new(0, 160, 0, 28)
+textBox.Size = UDim2.new(0, 160, 0, 28)
+UDim2.new(0, 12, 0, 44)
+textBox.Position = UDim2.new(0, 12, 0, 44)
+Color3.fromRGB(18, 18, 24)
+textBox.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+textBox.PlaceholderText = "Search item..."
+Color3.fromRGB(100, 100, 120)
+textBox.PlaceholderColor3 = Color3.fromRGB(100, 100, 120)
+Color3.fromRGB(255, 255, 255)
+textBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+textBox.Font = Enum.Font.GothamMedium
+textBox.TextSize = 9
+textBox.TextXAlignment = Enum.TextXAlignment.Left
+textBox.ZIndex = 2
+local uICorner8 = Instance.new("UICorner", textBox)
+local new8 = UDim.new(0, 6)
+uICorner8.CornerRadius = new8
+local uIPadding = Instance.new("UIPadding", textBox)
+local new9 = UDim.new(0, 8)
+uIPadding.PaddingLeft = new9
+local textButton5 = Instance.new("TextButton", frame)
+UDim2.new(0, 70, 0, 28)
+textButton5.Size = UDim2.new(0, 70, 0, 28)
+UDim2.new(0, 177, 0, 44)
+textButton5.Position = UDim2.new(0, 177, 0, 44)
+Color3.fromRGB(60, 30, 90)
+textButton5.BackgroundColor3 = Color3.fromRGB(60, 30, 90)
+textButton5.Text = "Search User"
+Color3.fromRGB(220, 180, 255)
+textButton5.TextColor3 = Color3.fromRGB(220, 180, 255)
+textButton5.Font = Enum.Font.GothamBold
+textButton5.TextSize = 8
+textButton5.ZIndex = 2
+local uICorner9 = Instance.new("UICorner", textButton5)
+local new10 = UDim.new(0, 6)
+uICorner9.CornerRadius = new10
+local textButton6 = Instance.new("TextButton", frame)
+UDim2.new(0, 50, 0, 28)
+textButton6.Size = UDim2.new(0, 50, 0, 28)
+UDim2.new(0, 252, 0, 44)
+textButton6.Position = UDim2.new(0, 252, 0, 44)
+Color3.fromRGB(35, 25, 50)
+textButton6.BackgroundColor3 = Color3.fromRGB(35, 25, 50)
+textButton6.Text = "Undo"
+Color3.fromRGB(200, 150, 255)
+textButton6.TextColor3 = Color3.fromRGB(200, 150, 255)
+textButton6.Font = Enum.Font.GothamBold
+textButton6.TextSize = 8
+textButton6.ZIndex = 2
+local uICorner10 = Instance.new("UICorner", textButton6)
+local new11 = UDim.new(0, 6)
+uICorner10.CornerRadius = new11
+local textButton7 = Instance.new("TextButton", frame)
+UDim2.new(0, 50, 0, 28)
+textButton7.Size = UDim2.new(0, 50, 0, 28)
+UDim2.new(0, 307, 0, 44)
+textButton7.Position = UDim2.new(0, 307, 0, 44)
+Color3.fromRGB(45, 18, 22)
+textButton7.BackgroundColor3 = Color3.fromRGB(45, 18, 22)
+textButton7.Text = "Reset"
+Color3.fromRGB(255, 90, 90)
+textButton7.TextColor3 = Color3.fromRGB(255, 90, 90)
+textButton7.Font = Enum.Font.GothamBold
+textButton7.TextSize = 8
+textButton7.ZIndex = 2
+local uICorner11 = Instance.new("UICorner", textButton7)
+local new12 = UDim.new(0, 6)
+uICorner11.CornerRadius = new12
+local scrollingFrame = Instance.new("ScrollingFrame", frame)
+UDim2.new(0, 345, 0, 26)
+scrollingFrame.Size = UDim2.new(0, 345, 0, 26)
+UDim2.new(0, 12, 0, 80)
+scrollingFrame.Position = UDim2.new(0, 12, 0, 80)
+scrollingFrame.BackgroundTransparency = 1
+scrollingFrame.ScrollBarThickness = 0
+UDim2.new(0, 0, 0, 0)
+scrollingFrame.CanvasSize = UDim2.new(0, 0, 0, 0)
+scrollingFrame.ClipsDescendants = true
+scrollingFrame.ZIndex = 2
+local uIListLayout = Instance.new("UIListLayout", scrollingFrame)
+uIListLayout.FillDirection = Enum.FillDirection.Horizontal
+local new13 = UDim.new(0, 5)
+uIListLayout.Padding = new13
+local scrollingFrame2 = Instance.new("ScrollingFrame", frame)
+UDim2.new(0, 345, 0, 196)
+scrollingFrame2.Size = UDim2.new(0, 345, 0, 196)
+UDim2.new(0, 12, 0, 112)
+scrollingFrame2.Position = UDim2.new(0, 12, 0, 112)
+scrollingFrame2.BackgroundTransparency = 1
+scrollingFrame2.ScrollBarThickness = 3
+Color3.fromRGB(140, 60, 255)
+scrollingFrame2.ScrollBarImageColor3 = Color3.fromRGB(140, 60, 255)
+scrollingFrame2.AutomaticCanvasSize = Enum.AutomaticSize.Y
+scrollingFrame2.ZIndex = 2
+local uIGridLayout = Instance.new("UIGridLayout", scrollingFrame2)
+UDim2.new(0, 80, 0, 90)
+uIGridLayout.CellSize = UDim2.new(0, 80, 0, 90)
+UDim2.new(0, 5, 0, 5)
+uIGridLayout.CellPadding = UDim2.new(0, 5, 0, 5)
+local frame3 = Instance.new("Frame", frame)
+UDim2.new(0, 155, 0, 264)
+frame3.Size = UDim2.new(0, 155, 0, 264)
+UDim2.new(1, -167, 0, 44)
+frame3.Position = UDim2.new(1, -167, 0, 44)
+Color3.fromRGB(16, 16, 22)
+frame3.BackgroundColor3 = Color3.fromRGB(16, 16, 22)
+frame3.ZIndex = 2
+local uICorner12 = Instance.new("UICorner", frame3)
+local new14 = UDim.new(0, 8)
+uICorner12.CornerRadius = new14
+local viewportFrame = Instance.new("ViewportFrame", frame3)
+UDim2.new(1, -8, 0, 170)
+viewportFrame.Size = UDim2.new(1, -8, 0, 170)
+UDim2.new(0, 4, 0, 4)
+viewportFrame.Position = UDim2.new(0, 4, 0, 4)
+viewportFrame.BackgroundTransparency = 1
+viewportFrame.ZIndex = 2
+local camera = Instance.new("Camera")
+viewportFrame.CurrentCamera = camera
+camera.Parent = viewportFrame
+local worldModel = Instance.new("WorldModel", viewportFrame)
+local spawn = task.spawn(function(...)x60bd5ba0b8e0)
+    worldModel:ClearAllChildren()
+    Character.Archivable = true
+    Character:Clone()
+    clone.Parent = worldModel
+    local HumanoidRootPart = clone:FindFirstChild("HumanoidRootPart")
+    Vector3.new(0, 0.4, 5)
+    CFrame.new((HumanoidRootPart.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart.Position)
+    camera.CFrame = CFrame.new((HumanoidRootPart.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart.Position)
+    RunService.RenderStepped:Connect(function(...)x60bd5ba13dc0)
+        CFrame.new(HumanoidRootPart.Position)
+        CFrame.Angles(0, (0+(arg1*0.5)), 0)
+        HumanoidRootPart.CFrame = (CFrame.new(HumanoidRootPart.Position)*CFrame.Angles(0, (0+(arg1*0.5)), 0))
+    end
+end
+local frame4 = Instance.new("Frame", frame3)
+UDim2.new(1, -8, 0, 38)
+frame4.Size = UDim2.new(1, -8, 0, 38)
+UDim2.new(0, 4, 0, 180)
+frame4.Position = UDim2.new(0, 4, 0, 180)
+Color3.fromRGB(22, 22, 30)
+frame4.BackgroundColor3 = Color3.fromRGB(22, 22, 30)
+frame4.ZIndex = 3
+local uICorner13 = Instance.new("UICorner", frame4)
+local new15 = UDim.new(0, 6)
+uICorner13.CornerRadius = new15
+local textLabel2 = Instance.new("TextLabel", frame4)
+UDim2.new(1, -50, 1, 0)
+textLabel2.Size = UDim2.new(1, -50, 1, 0)
+UDim2.new(0, 8, 0, 0)
+textLabel2.Position = UDim2.new(0, 8, 0, 0)
+textLabel2.Text = "\240\159\146\128 Headless"
+Color3.fromRGB(220, 220, 240)
+textLabel2.TextColor3 = Color3.fromRGB(220, 220, 240)
+textLabel2.Font = Enum.Font.GothamBold
+textLabel2.TextSize = 9
+textLabel2.TextXAlignment = Enum.TextXAlignment.Left
+textLabel2.BackgroundTransparency = 1
+textLabel2.ZIndex = 3
+local textButton8 = Instance.new("TextButton", frame4)
+UDim2.new(0, 36, 0, 20)
+textButton8.Size = UDim2.new(0, 36, 0, 20)
+UDim2.new(1, -42, 0.5, -10)
+textButton8.Position = UDim2.new(1, -42, 0.5, -10)
+Color3.fromRGB(40, 40, 52)
+textButton8.BackgroundColor3 = Color3.fromRGB(40, 40, 52)
+textButton8.Text = ""
+textButton8.ZIndex = 3
+local uICorner14 = Instance.new("UICorner", textButton8)
+local new16 = UDim.new(1, 0)
+uICorner14.CornerRadius = new16
+local frame5 = Instance.new("Frame", textButton8)
+UDim2.new(0, 16, 0, 16)
+frame5.Size = UDim2.new(0, 16, 0, 16)
+UDim2.new(0, 2, 0.5, -8)
+frame5.Position = UDim2.new(0, 2, 0.5, -8)
+Color3.fromRGB(200, 200, 210)
+frame5.BackgroundColor3 = Color3.fromRGB(200, 200, 210)
+frame5.ZIndex = 4
+local uICorner15 = Instance.new("UICorner", frame5)
+local new17 = UDim.new(1, 0)
+uICorner15.CornerRadius = new17
+textButton8.MouseButton1Click:Connect(function(...)x60bd5ba3f570)
+    UDim2.new(textButton8.Size.X.Scale, (textButton8.Size.X.Offset-3), textButton8.Size.Y.Scale, (textButton8.Size.Y.Offset-3))
+    UDim2.new(1, -18, 0.5, -8)
+    Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+end
+local frame6 = Instance.new("Frame", frame3)
+UDim2.new(1, -8, 0, 38)
+frame6.Size = UDim2.new(1, -8, 0, 38)
+UDim2.new(0, 4, 0, 222)
+frame6.Position = UDim2.new(0, 4, 0, 222)
+Color3.fromRGB(22, 22, 30)
+frame6.BackgroundColor3 = Color3.fromRGB(22, 22, 30)
+frame6.ZIndex = 3
+local uICorner16 = Instance.new("UICorner", frame6)
+local new18 = UDim.new(0, 6)
+uICorner16.CornerRadius = new18
+local textLabel3 = Instance.new("TextLabel", frame6)
+UDim2.new(1, -50, 1, 0)
+textLabel3.Size = UDim2.new(1, -50, 1, 0)
+UDim2.new(0, 8, 0, 0)
+textLabel3.Position = UDim2.new(0, 8, 0, 0)
+textLabel3.Text = "\240\159\166\181 Korblox Leg"
+Color3.fromRGB(220, 220, 240)
+textLabel3.TextColor3 = Color3.fromRGB(220, 220, 240)
+textLabel3.Font = Enum.Font.GothamBold
+textLabel3.TextSize = 9
+textLabel3.TextXAlignment = Enum.TextXAlignment.Left
+textLabel3.BackgroundTransparency = 1
+textLabel3.ZIndex = 3
+local textButton9 = Instance.new("TextButton", frame6)
+UDim2.new(0, 36, 0, 20)
+textButton9.Size = UDim2.new(0, 36, 0, 20)
+UDim2.new(1, -42, 0.5, -10)
+textButton9.Position = UDim2.new(1, -42, 0.5, -10)
+Color3.fromRGB(40, 40, 52)
+textButton9.BackgroundColor3 = Color3.fromRGB(40, 40, 52)
+textButton9.Text = ""
+textButton9.ZIndex = 3
+local uICorner17 = Instance.new("UICorner", textButton9)
+local new19 = UDim.new(1, 0)
+uICorner17.CornerRadius = new19
+local frame7 = Instance.new("Frame", textButton9)
+UDim2.new(0, 16, 0, 16)
+frame7.Size = UDim2.new(0, 16, 0, 16)
+UDim2.new(0, 2, 0.5, -8)
+frame7.Position = UDim2.new(0, 2, 0.5, -8)
+Color3.fromRGB(200, 200, 210)
+frame7.BackgroundColor3 = Color3.fromRGB(200, 200, 210)
+frame7.ZIndex = 4
+local uICorner18 = Instance.new("UICorner", frame7)
+local new20 = UDim.new(1, 0)
+uICorner18.CornerRadius = new20
+textButton9.MouseButton1Click:Connect(function(...)x60bd5b9a9f20)
+    UDim2.new(textButton9.Size.X.Scale, (textButton9.Size.X.Offset-3), textButton9.Size.Y.Scale, (textButton9.Size.Y.Offset-3))
+    UDim2.new(1, -18, 0.5, -8)
+    Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+end
+LocalPlayer.CharacterAdded:Connect(function(...)x60bd5ba479b0)
+    task.wait(1)
+end
+local frame8 = Instance.new("Frame", frame)
+UDim2.new(0, 325, 0, 45)
+frame8.Size = UDim2.new(0, 325, 0, 45)
+UDim2.new(0, 12, 0, 44)
+frame8.Position = UDim2.new(0, 12, 0, 44)
+Color3.fromRGB(16, 16, 24)
+frame8.BackgroundColor3 = Color3.fromRGB(16, 16, 24)
+frame8.Visible = false
+frame8.ZIndex = 15
+local uICorner19 = Instance.new("UICorner", frame8)
+local new21 = UDim.new(0, 6)
+uICorner19.CornerRadius = new21
+local uIStroke3 = Instance.new("UIStroke", frame8)
+Color3.fromRGB(124, 50, 255)
+uIStroke3.Color = Color3.fromRGB(124, 50, 255)
+uIStroke3.Thickness = 1.5
+local textBox2 = Instance.new("TextBox", frame8)
+UDim2.new(0, 205, 0, 31)
+textBox2.Size = UDim2.new(0, 205, 0, 31)
+UDim2.new(0, 7, 0, 7)
+textBox2.Position = UDim2.new(0, 7, 0, 7)
+Color3.fromRGB(24, 24, 34)
+textBox2.BackgroundColor3 = Color3.fromRGB(24, 24, 34)
+textBox2.PlaceholderText = "Outfit name..."
+Color3.fromRGB(255, 255, 255)
+textBox2.TextColor3 = Color3.fromRGB(255, 255, 255)
+textBox2.Font = Enum.Font.GothamMedium
+textBox2.TextSize = 9
+textBox2.ZIndex = 16
+local uICorner20 = Instance.new("UICorner", textBox2)
+local new22 = UDim.new(0, 5)
+uICorner20.CornerRadius = new22
+local uIPadding2 = Instance.new("UIPadding", textBox2)
+local new23 = UDim.new(0, 8)
+uIPadding2.PaddingLeft = new23
+local textButton10 = Instance.new("TextButton", frame8)
+UDim2.new(0, 48, 0, 31)
+textButton10.Size = UDim2.new(0, 48, 0, 31)
+UDim2.new(0, 218, 0, 7)
+textButton10.Position = UDim2.new(0, 218, 0, 7)
+Color3.fromRGB(40, 140, 60)
+textButton10.BackgroundColor3 = Color3.fromRGB(40, 140, 60)
+textButton10.Text = "Save"
+Color3.fromRGB(255, 255, 255)
+textButton10.TextColor3 = Color3.fromRGB(255, 255, 255)
+textButton10.Font = Enum.Font.GothamBold
+textButton10.TextSize = 9
+textButton10.ZIndex = 16
+local uICorner21 = Instance.new("UICorner", textButton10)
+local new24 = UDim.new(0, 5)
+uICorner21.CornerRadius = new24
+local textButton11 = Instance.new("TextButton", frame8)
+UDim2.new(0, 45, 0, 31)
+textButton11.Size = UDim2.new(0, 45, 0, 31)
+UDim2.new(0, 271, 0, 7)
+textButton11.Position = UDim2.new(0, 271, 0, 7)
+Color3.fromRGB(180, 40, 60)
+textButton11.BackgroundColor3 = Color3.fromRGB(180, 40, 60)
+textButton11.Text = "X"
+Color3.fromRGB(255, 255, 255)
+textButton11.TextColor3 = Color3.fromRGB(255, 255, 255)
+textButton11.Font = Enum.Font.GothamBold
+textButton11.TextSize = 9
+textButton11.ZIndex = 16
+local uICorner22 = Instance.new("UICorner", textButton11)
+local new25 = UDim.new(0, 5)
+uICorner22.CornerRadius = new25
+textButton11.MouseButton1Click:Connect(function(...)x60bd5b9893f0)
+    frame8.Visible = false
+end
+textButton10.MouseButton1Click:Connect(function(...)x60bd5b9b4770)
+    local children = Character:GetChildren()
+    frame8.Visible = false
+end
+textBox2.FocusLost:Connect(function(...)x60bd5b9b3960)
+    local children2 = Character:GetChildren()
+    frame8.Visible = false
+end
+local frame9 = Instance.new("Frame", frame)
+UDim2.new(0, 240, 0, 100)
+frame9.Size = UDim2.new(0, 240, 0, 100)
+UDim2.new(0, 12, 1, -110)
+frame9.Position = UDim2.new(0, 12, 1, -110)
+Color3.fromRGB(16, 16, 24)
+frame9.BackgroundColor3 = Color3.fromRGB(16, 16, 24)
+frame9.Visible = false
+frame9.ZIndex = 5
+local uICorner23 = Instance.new("UICorner", frame9)
+local new26 = UDim.new(0, 8)
+uICorner23.CornerRadius = new26
+local uIStroke4 = Instance.new("UIStroke", frame9)
+Color3.fromRGB(124, 50, 255)
+uIStroke4.Color = Color3.fromRGB(124, 50, 255)
+uIStroke4.Thickness = 1.5
+local textBox3 = Instance.new("TextBox", frame9)
+UDim2.new(1, -16, 0, 24)
+textBox3.Size = UDim2.new(1, -16, 0, 24)
+UDim2.new(0, 8, 0, 8)
+textBox3.Position = UDim2.new(0, 8, 0, 8)
+Color3.fromRGB(24, 24, 34)
+textBox3.BackgroundColor3 = Color3.fromRGB(24, 24, 34)
+textBox3.PlaceholderText = "Enter username..."
+Color3.fromRGB(255, 255, 255)
+textBox3.TextColor3 = Color3.fromRGB(255, 255, 255)
+textBox3.Font = Enum.Font.GothamMedium
+textBox3.TextSize = 9
+textBox3.ZIndex = 6
+local uICorner24 = Instance.new("UICorner", textBox3)
+local new27 = UDim.new(0, 5)
+uICorner24.CornerRadius = new27
+local imageLabel = Instance.new("ImageLabel", frame9)
+UDim2.new(0, 50, 0, 50)
+imageLabel.Size = UDim2.new(0, 50, 0, 50)
+UDim2.new(0, 8, 0, 38)
+imageLabel.Position = UDim2.new(0, 8, 0, 38)
+imageLabel.BackgroundTransparency = 1
+imageLabel.ScaleType = Enum.ScaleType.Fit
+imageLabel.ZIndex = 6
+local uICorner25 = Instance.new("UICorner", imageLabel)
+local new28 = UDim.new(0, 6)
+uICorner25.CornerRadius = new28
+local textLabel4 = Instance.new("TextLabel", frame9)
+UDim2.new(1, -70, 0, 18)
+textLabel4.Size = UDim2.new(1, -70, 0, 18)
+UDim2.new(0, 65, 0, 38)
+textLabel4.Position = UDim2.new(0, 65, 0, 38)
+textLabel4.Text = "Waiting for user..."
+Color3.fromRGB(200, 200, 220)
+textLabel4.TextColor3 = Color3.fromRGB(200, 200, 220)
+textLabel4.Font = Enum.Font.GothamBold
+textLabel4.TextSize = 8
+textLabel4.TextXAlignment = Enum.TextXAlignment.Left
+textLabel4.BackgroundTransparency = 1
+textLabel4.ZIndex = 6
+local textButton12 = Instance.new("TextButton", frame9)
+UDim2.new(1, -70, 0, 26)
+textButton12.Size = UDim2.new(1, -70, 0, 26)
+UDim2.new(0, 65, 0, 60)
+textButton12.Position = UDim2.new(0, 65, 0, 60)
+Color3.fromRGB(40, 140, 60)
+textButton12.BackgroundColor3 = Color3.fromRGB(40, 140, 60)
+textButton12.Text = "Wear Full Outfit"
+Color3.fromRGB(255, 255, 255)
+textButton12.TextColor3 = Color3.fromRGB(255, 255, 255)
+textButton12.Font = Enum.Font.GothamBold
+textButton12.TextSize = 8
+textButton12.ZIndex = 6
+local uICorner26 = Instance.new("UICorner", textButton12)
+local new29 = UDim.new(0, 5)
+uICorner26.CornerRadius = new29
+textButton5.MouseButton1Click:Connect(function(...)x60bd5bab43d0)
+    UDim2.new(textButton5.Size.X.Scale, (textButton5.Size.X.Offset-3), textButton5.Size.Y.Scale, (textButton5.Size.Y.Offset-3))
+    frame9.Visible = false
+end
+local getPropertyChangedSignal = textBox3:GetPropertyChangedSignal("Text")
+getPropertyChangedSignal:Connect(function(...)x60bd5b9915b0)
+    local getUserIdFromNameAsync = Players:GetUserIdFromNameAsync(textBox3.Text)
+    imageLabel.Image = "rbxthumb://type=AvatarHeadShot&id=getUserIdFromNameAsync&w=150&h=150"
+    textLabel4.Text = "@textBox3.Text"
+end
+textBox3.FocusLost:Connect(function(...)x60bd5ba08850)
+    local getUserIdFromNameAsync2 = Players:GetUserIdFromNameAsync(textBox3.Text)
+    imageLabel.Image = "rbxthumb://type=AvatarHeadShot&id=getUserIdFromNameAsync2&w=150&h=150"
+    textLabel4.Text = "@textBox3.Text"
+end
+textButton12.MouseButton1Click:Connect(function(...)x60bd5ba235a0)
+    UDim2.new(textButton12.Size.X.Scale, (textButton12.Size.X.Offset-3), textButton12.Size.Y.Scale, (textButton12.Size.Y.Offset-3))
+    local humanoid3 = Character:FindFirstChildOfClass("Humanoid")
+    local children3 = Character:GetChildren()
+    local isA = v1:IsA("Accessory")
+    v1:Destroy()
+    local getCharacterAppearanceAsync = Players:GetCharacterAppearanceAsync(getUserIdFromNameAsync2)
+    local children4 = getCharacterAppearanceAsync:GetChildren()
+    local isA2 = v1:IsA("Accessory")
+    v1.Name = "v1"
+    v1:Clone()
+    clone.Parent = Character
+    local buildRigFromAttachments = humanoid3:BuildRigFromAttachments()
+    worldModel:ClearAllChildren()
+    Character.Archivable = true
+    Character:Clone()
+    clone.Parent = worldModel
+    local HumanoidRootPart2 = clone:FindFirstChild("HumanoidRootPart")
+    Vector3.new(0, 0.4, 5)
+    CFrame.new((HumanoidRootPart2.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart2.Position)
+    camera.CFrame = CFrame.new((HumanoidRootPart2.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart2.Position)
+    RunService.RenderStepped:Connect(function(...)x60bd5ba6d7a0)
+        CFrame.new(HumanoidRootPart2.Position)
+        CFrame.Angles(0, (0+(arg1*0.5)), 0)
+        HumanoidRootPart2.CFrame = (CFrame.new(HumanoidRootPart2.Position)*CFrame.Angles(0, (0+(arg1*0.5)), 0))
+    end
+    frame9.Visible = false
+end
+local textButton13 = Instance.new("TextButton", scrollingFrame)
+UDim2.new(0, 68, 1, 0)
+textButton13.Size = UDim2.new(0, 68, 1, 0)
+textButton13.Text = "All"
+Color3.fromRGB(160, 160, 180)
+textButton13.TextColor3 = Color3.fromRGB(160, 160, 180)
+textButton13.Font = Enum.Font.GothamMedium
+textButton13.TextSize = 8
+Color3.fromRGB(18, 18, 24)
+textButton13.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+textButton13.ZIndex = 2
+local uICorner27 = Instance.new("UICorner", textButton13)
+local new30 = UDim.new(0, 5)
+uICorner27.CornerRadius = new30
+textButton13.MouseButton1Click:Connect(function(...)x60bd5ba26b80)
+    UDim2.new(textButton13.Size.X.Scale, (textButton13.Size.X.Offset-3), textButton13.Size.Y.Scale, (textButton13.Size.Y.Offset-3))
+    local children5 = scrollingFrame:GetChildren()
+    local isA3 = v1:IsA("TextButton")
+    Color3.fromRGB(18, 18, 24)
+    v1.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+    Color3.fromRGB(160, 160, 180)
+    v1.TextColor3 = Color3.fromRGB(160, 160, 180)
+    Color3.fromRGB(124, 50, 255)
+    textButton13.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+    textButton13.TextColor3 = Color3.fromRGB(255, 255, 255)
+    frame8.Visible = false
+    frame9.Visible = false
+    local children6 = scrollingFrame2:GetChildren()
+    local isA4 = v1:IsA("Frame")
+    v1:Destroy()
+    local spawn2 = task.spawn(function(...)x60bd5bad39c0)
+    end
+end
+local textButton14 = Instance.new("TextButton", scrollingFrame)
+UDim2.new(0, 68, 1, 0)
+textButton14.Size = UDim2.new(0, 68, 1, 0)
+textButton14.Text = "Clothing"
+Color3.fromRGB(160, 160, 180)
+textButton14.TextColor3 = Color3.fromRGB(160, 160, 180)
+textButton14.Font = Enum.Font.GothamMedium
+textButton14.TextSize = 8
+Color3.fromRGB(18, 18, 24)
+textButton14.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+textButton14.ZIndex = 2
+local uICorner28 = Instance.new("UICorner", textButton14)
+local new31 = UDim.new(0, 5)
+uICorner28.CornerRadius = new31
+textButton14.MouseButton1Click:Connect(function(...)x60bd5b9dbf20)
+    UDim2.new(textButton14.Size.X.Scale, (textButton14.Size.X.Offset-3), textButton14.Size.Y.Scale, (textButton14.Size.Y.Offset-3))
+    local children7 = scrollingFrame:GetChildren()
+    local isA5 = v1:IsA("TextButton")
+    Color3.fromRGB(18, 18, 24)
+    v1.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+    Color3.fromRGB(160, 160, 180)
+    v1.TextColor3 = Color3.fromRGB(160, 160, 180)
+    Color3.fromRGB(124, 50, 255)
+    textButton14.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+    textButton14.TextColor3 = Color3.fromRGB(255, 255, 255)
+    frame8.Visible = false
+    frame9.Visible = false
+    local children8 = scrollingFrame2:GetChildren()
+    local isA6 = v1:IsA("Frame")
+    v1:Destroy()
+    local spawn3 = task.spawn(function(...)x60bd5b98a550)
+    end
+end
+local textButton15 = Instance.new("TextButton", scrollingFrame)
+UDim2.new(0, 68, 1, 0)
+textButton15.Size = UDim2.new(0, 68, 1, 0)
+textButton15.Text = "Accessories"
+Color3.fromRGB(160, 160, 180)
+textButton15.TextColor3 = Color3.fromRGB(160, 160, 180)
+textButton15.Font = Enum.Font.GothamMedium
+textButton15.TextSize = 8
+Color3.fromRGB(18, 18, 24)
+textButton15.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+textButton15.ZIndex = 2
+local uICorner29 = Instance.new("UICorner", textButton15)
+local new32 = UDim.new(0, 5)
+uICorner29.CornerRadius = new32
+textButton15.MouseButton1Click:Connect(function(...)x60bd5bac0be0)
+    UDim2.new(textButton15.Size.X.Scale, (textButton15.Size.X.Offset-3), textButton15.Size.Y.Scale, (textButton15.Size.Y.Offset-3))
+    local children9 = scrollingFrame:GetChildren()
+    local isA7 = v1:IsA("TextButton")
+    Color3.fromRGB(18, 18, 24)
+    v1.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+    Color3.fromRGB(160, 160, 180)
+    v1.TextColor3 = Color3.fromRGB(160, 160, 180)
+    Color3.fromRGB(124, 50, 255)
+    textButton15.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+    textButton15.TextColor3 = Color3.fromRGB(255, 255, 255)
+    uICorner29.Visible = false
+    frame9.Visible = false
+    local children10 = scrollingFrame2:GetChildren()
+    local isA8 = v1:IsA("Frame")
+    v1:Destroy()
+    local spawn4 = task.spawn(function(...)x60bd5ba51890)
+    end
+end
+local textButton16 = Instance.new("TextButton", scrollingFrame)
+UDim2.new(0, 68, 1, 0)
+textButton16.Size = UDim2.new(0, 68, 1, 0)
+textButton16.Text = "Hair"
+Color3.fromRGB(160, 160, 180)
+textButton16.TextColor3 = Color3.fromRGB(160, 160, 180)
+textButton16.Font = Enum.Font.GothamMedium
+textButton16.TextSize = 8
+Color3.fromRGB(18, 18, 24)
+textButton16.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+textButton16.ZIndex = 2
+local uICorner30 = Instance.new("UICorner", textButton16)
+local new33 = UDim.new(0, 5)
+uICorner30.CornerRadius = new33
+textButton16.MouseButton1Click:Connect(function(...)x60bd5bb591b0)
+    UDim2.new(textButton16.Size.X.Scale, (textButton16.Size.X.Offset-3), textButton16.Size.Y.Scale, (textButton16.Size.Y.Offset-3))
+    local children11 = scrollingFrame:GetChildren()
+    local isA9 = v1:IsA("TextButton")
+    Color3.fromRGB(18, 18, 24)
+    v1.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+    Color3.fromRGB(160, 160, 180)
+    v1.TextColor3 = Color3.fromRGB(160, 160, 180)
+    Color3.fromRGB(124, 50, 255)
+    textButton16.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+    textButton16.TextColor3 = Color3.fromRGB(255, 255, 255)
+    uICorner29.Visible = false
+    frame9.Visible = false
+    local children12 = scrollingFrame2:GetChildren()
+    local isA10 = v1:IsA("Frame")
+    v1:Destroy()
+    local spawn5 = task.spawn(function(...)x60bd5ba70680)
+    end
+end
+local textButton17 = Instance.new("TextButton", scrollingFrame)
+UDim2.new(0, 68, 1, 0)
+textButton17.Size = UDim2.new(0, 68, 1, 0)
+textButton17.Text = "Face"
+Color3.fromRGB(160, 160, 180)
+textButton17.TextColor3 = Color3.fromRGB(160, 160, 180)
+textButton17.Font = Enum.Font.GothamMedium
+textButton17.TextSize = 8
+Color3.fromRGB(18, 18, 24)
+textButton17.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+textButton17.ZIndex = 2
+local uICorner31 = Instance.new("UICorner", textButton17)
+local new34 = UDim.new(0, 5)
+uICorner31.CornerRadius = new34
+textButton17.MouseButton1Click:Connect(function(...)x60bd5b9d8240)
+    UDim2.new(textButton17.Size.X.Scale, (textButton17.Size.X.Offset-3), textButton17.Size.Y.Scale, (textButton17.Size.Y.Offset-3))
+    local children13 = scrollingFrame:GetChildren()
+    local isA11 = v1:IsA("TextButton")
+    Color3.fromRGB(18, 18, 24)
+    v1.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+    Color3.fromRGB(160, 160, 180)
+    v1.TextColor3 = Color3.fromRGB(160, 160, 180)
+    Color3.fromRGB(124, 50, 255)
+    textButton17.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+    textButton17.TextColor3 = Color3.fromRGB(255, 255, 255)
+    uICorner29.Visible = false
+    frame9.Visible = false
+    local children14 = scrollingFrame2:GetChildren()
+    local isA12 = v1:IsA("Frame")
+    v1:Destroy()
+    local spawn6 = task.spawn(function(...)x60bd5b99c800)
+    end
+end
+local textButton18 = Instance.new("TextButton", scrollingFrame)
+UDim2.new(0, 68, 1, 0)
+textButton18.Size = UDim2.new(0, 68, 1, 0)
+textButton18.Text = "Saved"
+Color3.fromRGB(160, 160, 180)
+textButton18.TextColor3 = Color3.fromRGB(160, 160, 180)
+textButton18.Font = Enum.Font.GothamMedium
+textButton18.TextSize = 8
+Color3.fromRGB(18, 18, 24)
+textButton18.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+textButton18.ZIndex = 2
+local uICorner32 = Instance.new("UICorner", textButton18)
+local new35 = UDim.new(0, 5)
+uICorner32.CornerRadius = new35
+textButton18.MouseButton1Click:Connect(function(...)x60bd5bac2160)
+    UDim2.new(textButton18.Size.X.Scale, (textButton18.Size.X.Offset-3), textButton18.Size.Y.Scale, (textButton18.Size.Y.Offset-3))
+    local children15 = scrollingFrame:GetChildren()
+    local isA13 = v1:IsA("TextButton")
+    Color3.fromRGB(18, 18, 24)
+    v1.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+    Color3.fromRGB(160, 160, 180)
+    v1.TextColor3 = Color3.fromRGB(160, 160, 180)
+    Color3.fromRGB(124, 50, 255)
+    textButton18.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    Color3.fromRGB(255, 255, 255)
+    textButton18.TextColor3 = Color3.fromRGB(255, 255, 255)
+    uICorner29.Visible = false
+    local children16 = scrollingFrame2:GetChildren()
+    local isA14 = v1:IsA("Frame")
+    v1:Destroy()
+    local textButton19 = Instance.new("TextButton", scrollingFrame2)
+    UDim2.new(1, -10, 0, 32)
+    textButton19.Size = UDim2.new(1, -10, 0, 32)
+    Color3.fromRGB(124, 50, 255)
+    textButton19.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    textButton19.Text = "+ Save Current Avatar"
+    Color3.fromRGB(255, 255, 255)
+    textButton19.TextColor3 = Color3.fromRGB(255, 255, 255)
+    textButton19.Font = Enum.Font.GothamBold
+    textButton19.TextSize = 9
+    local uICorner33 = Instance.new("UICorner", textButton19)
+    local new36 = UDim.new(0, 6)
+    uICorner33.CornerRadius = new36
+    textButton19.MouseButton1Click:Connect(function(...)x60bd5ba01d80)
+        UDim2.new(textButton19.Size.X.Scale, (textButton19.Size.X.Offset-3), textButton19.Size.Y.Scale, (textButton19.Size.Y.Offset-3))
+        textButton17.Text = ""
+        uICorner29.Visible = true
+        local captureFocus = textButton17:CaptureFocus()
+    end
+    local frame10 = Instance.new("Frame", scrollingFrame2)
+    UDim2.new(1, -10, 0, 50)
+    frame10.Size = UDim2.new(1, -10, 0, 50)
+    Color3.fromRGB(18, 18, 24)
+    frame10.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+    local uICorner34 = Instance.new("UICorner", frame10)
+    local new37 = UDim.new(0, 6)
+    uICorner34.CornerRadius = new37
+    local viewportFrame2 = Instance.new("ViewportFrame", frame10)
+    UDim2.new(0, 40, 0, 40)
+    viewportFrame2.Size = UDim2.new(0, 40, 0, 40)
+    UDim2.new(0, 5, 0, 5)
+    viewportFrame2.Position = UDim2.new(0, 5, 0, 5)
+    viewportFrame2.BackgroundTransparency = 1
+    local camera2 = Instance.new("Camera")
+    viewportFrame2.CurrentCamera = camera2
+    camera2.Parent = viewportFrame2
+    local worldModel2 = Instance.new("WorldModel", viewportFrame2)
+    Character.Archivable = true
+    Character:Clone()
+    clone.Parent = worldModel2
+    local HumanoidRootPart3 = clone:FindFirstChild("HumanoidRootPart")
+    Vector3.new(0, 0.2, 4.2)
+    CFrame.new((HumanoidRootPart3.Position+Vector3.new(0, 0.2, 4.2)), HumanoidRootPart3.Position)
+    camera2.CFrame = CFrame.new((HumanoidRootPart3.Position+Vector3.new(0, 0.2, 4.2)), HumanoidRootPart3.Position)
+    RunService.RenderStepped:Connect(function(...)x60bd5b9b0200)
+        CFrame.new(HumanoidRootPart3.Position)
+        CFrame.Angles(0, (0+(arg1*0.8)), 0)
+        HumanoidRootPart3.CFrame = (CFrame.new(HumanoidRootPart3.Position)*CFrame.Angles(0, (0+(arg1*0.8)), 0))
+    end
+    local textLabel5 = Instance.new("TextLabel", frame10)
+    UDim2.new(0.45, 0, 1, 0)
+    textLabel5.Size = UDim2.new(0.45, 0, 1, 0)
+    UDim2.new(0, 52, 0, 0)
+    textLabel5.Position = UDim2.new(0, 52, 0, 0)
+    textLabel5.Text = textButton17.Text
+    Color3.fromRGB(220, 220, 240)
+    textLabel5.TextColor3 = Color3.fromRGB(220, 220, 240)
+    textLabel5.Font = Enum.Font.GothamBold
+    textLabel5.TextSize = 9
+    textLabel5.TextXAlignment = Enum.TextXAlignment.Left
+    textLabel5.BackgroundTransparency = 1
+    local textButton20 = Instance.new("TextButton", frame10)
+    UDim2.new(0, 45, 0, 24)
+    textButton20.Size = UDim2.new(0, 45, 0, 24)
+    UDim2.new(1, -95, 0.5, -12)
+    textButton20.Position = UDim2.new(1, -95, 0.5, -12)
+    Color3.fromRGB(40, 140, 60)
+    textButton20.BackgroundColor3 = Color3.fromRGB(40, 140, 60)
+    textButton20.Text = "Load"
+    Color3.fromRGB(255, 255, 255)
+    textButton20.TextColor3 = Color3.fromRGB(255, 255, 255)
+    textButton20.Font = Enum.Font.GothamBold
+    textButton20.TextSize = 8
+    local uICorner35 = Instance.new("UICorner", textButton20)
+    local new38 = UDim.new(0, 4)
+    uICorner35.CornerRadius = new38
+    local textButton21 = Instance.new("TextButton", frame10)
+    UDim2.new(0, 40, 0, 24)
+    textButton21.Size = UDim2.new(0, 40, 0, 24)
+    UDim2.new(1, -46, 0.5, -12)
+    textButton21.Position = UDim2.new(1, -46, 0.5, -12)
+    Color3.fromRGB(180, 40, 60)
+    textButton21.BackgroundColor3 = Color3.fromRGB(180, 40, 60)
+    textButton21.Text = "Delete"
+    Color3.fromRGB(255, 255, 255)
+    textButton21.TextColor3 = Color3.fromRGB(255, 255, 255)
+    textButton21.Font = Enum.Font.GothamBold
+    textButton21.TextSize = 8
+    local uICorner36 = Instance.new("UICorner", textButton21)
+    local new39 = UDim.new(0, 4)
+    uICorner36.CornerRadius = new39
+    textButton20.MouseButton1Click:Connect(function(...)x60bd5bad8970)
+        UDim2.new(textButton20.Size.X.Scale, (textButton20.Size.X.Offset-3), textButton20.Size.Y.Scale, (textButton20.Size.Y.Offset-3))
+        local humanoid4 = Character:FindFirstChildOfClass("Humanoid")
+        local children17 = Character:GetChildren()
+        local buildRigFromAttachments2 = humanoid4:BuildRigFromAttachments()
+        worldModel:ClearAllChildren()
+        Character.Archivable = true
+        Character:Clone()
+        clone.Parent = worldModel
+        local HumanoidRootPart4 = clone:FindFirstChild("HumanoidRootPart")
+        Vector3.new(0, 0.4, 5)
+        CFrame.new((HumanoidRootPart4.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart4.Position)
+        camera.CFrame = CFrame.new((HumanoidRootPart4.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart4.Position)
+        RunService.RenderStepped:Connect(function(...)x60bd5ba13210)
+            CFrame.new(HumanoidRootPart4.Position)
+            CFrame.Angles(0, (0+(arg1*0.5)), 0)
+            HumanoidRootPart4.CFrame = (CFrame.new(HumanoidRootPart4.Position)*CFrame.Angles(0, (0+(arg1*0.5)), 0))
+        end
+    end
+    textButton21.MouseButton1Click:Connect(function(...)x60bd5ba5ed40)
+        UDim2.new(textButton21.Size.X.Scale, (textButton21.Size.X.Offset-3), textButton21.Size.Y.Scale, (textButton21.Size.Y.Offset-3))
+        local children18 = scrollingFrame2:GetChildren()
+        local isA15 = v1:IsA("Frame")
+        v1:Destroy()
+        local textButton22 = Instance.new("TextButton", scrollingFrame2)
+        UDim2.new(1, -10, 0, 32)
+        textButton22.Size = UDim2.new(1, -10, 0, 32)
+        Color3.fromRGB(124, 50, 255)
+        textButton22.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+        textButton22.Text = "+ Save Current Avatar"
+        Color3.fromRGB(255, 255, 255)
+        textButton22.TextColor3 = Color3.fromRGB(255, 255, 255)
+        textButton22.Font = Enum.Font.GothamBold
+        textButton22.TextSize = 9
+        local uICorner37 = Instance.new("UICorner", textButton22)
+        local new40 = UDim.new(0, 6)
+        uICorner37.CornerRadius = new40
+        textButton22.MouseButton1Click:Connect(function(...)x60bd5ba96c60)
+            UDim2.new(textButton22.Size.X.Scale, (textButton22.Size.X.Offset-3), textButton22.Size.Y.Scale, (textButton22.Size.Y.Offset-3))
+            textButton17.Text = ""
+            uICorner29.Visible = true
+            local captureFocus2 = textButton17:CaptureFocus()
+        end
+        local frame11 = Instance.new("Frame", scrollingFrame2)
+        UDim2.new(1, -10, 0, 50)
+        frame11.Size = UDim2.new(1, -10, 0, 50)
+        Color3.fromRGB(18, 18, 24)
+        frame11.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+        local uICorner38 = Instance.new("UICorner", frame11)
+        local new41 = UDim.new(0, 6)
+        uICorner38.CornerRadius = new41
+        local viewportFrame3 = Instance.new("ViewportFrame", frame11)
+        UDim2.new(0, 40, 0, 40)
+        viewportFrame3.Size = UDim2.new(0, 40, 0, 40)
+        UDim2.new(0, 5, 0, 5)
+        viewportFrame3.Position = UDim2.new(0, 5, 0, 5)
+        viewportFrame3.BackgroundTransparency = 1
+        local camera3 = Instance.new("Camera")
+        viewportFrame3.CurrentCamera = camera3
+        camera3.Parent = viewportFrame3
+        local worldModel3 = Instance.new("WorldModel", viewportFrame3)
+        Character.Archivable = true
+        Character:Clone()
+        clone.Parent = worldModel3
+        local HumanoidRootPart5 = clone:FindFirstChild("HumanoidRootPart")
+        Vector3.new(0, 0.2, 4.2)
+        CFrame.new((HumanoidRootPart5.Position+Vector3.new(0, 0.2, 4.2)), HumanoidRootPart5.Position)
+        camera3.CFrame = CFrame.new((HumanoidRootPart5.Position+Vector3.new(0, 0.2, 4.2)), HumanoidRootPart5.Position)
+        RunService.RenderStepped:Connect(function(...)x60bd5baa4ed0)
+            CFrame.new(HumanoidRootPart5.Position)
+            CFrame.Angles(0, (0+(arg1*0.8)), 0)
+            HumanoidRootPart5.CFrame = (CFrame.new(HumanoidRootPart5.Position)*CFrame.Angles(0, (0+(arg1*0.8)), 0))
+        end
+        local textLabel6 = Instance.new("TextLabel", frame11)
+        UDim2.new(0.45, 0, 1, 0)
+        textLabel6.Size = UDim2.new(0.45, 0, 1, 0)
+        UDim2.new(0, 52, 0, 0)
+        textLabel6.Position = UDim2.new(0, 52, 0, 0)
+        textLabel6.Text = textButton17.Text
+        Color3.fromRGB(220, 220, 240)
+        textLabel6.TextColor3 = Color3.fromRGB(220, 220, 240)
+        textLabel6.Font = Enum.Font.GothamBold
+        textLabel6.TextSize = 9
+        textLabel6.TextXAlignment = Enum.TextXAlignment.Left
+        textLabel6.BackgroundTransparency = 1
+        local textButton23 = Instance.new("TextButton", frame11)
+        UDim2.new(0, 45, 0, 24)
+        textButton23.Size = UDim2.new(0, 45, 0, 24)
+        UDim2.new(1, -95, 0.5, -12)
+        textButton23.Position = UDim2.new(1, -95, 0.5, -12)
+        Color3.fromRGB(40, 140, 60)
+        textButton23.BackgroundColor3 = Color3.fromRGB(40, 140, 60)
+        textButton23.Text = "Load"
+        Color3.fromRGB(255, 255, 255)
+        textButton23.TextColor3 = Color3.fromRGB(255, 255, 255)
+        textButton23.Font = Enum.Font.GothamBold
+        textButton23.TextSize = 8
+        local uICorner39 = Instance.new("UICorner", textButton23)
+        local new42 = UDim.new(0, 4)
+        uICorner39.CornerRadius = new42
+        local textButton24 = Instance.new("TextButton", frame11)
+        UDim2.new(0, 40, 0, 24)
+        textButton24.Size = UDim2.new(0, 40, 0, 24)
+        UDim2.new(1, -46, 0.5, -12)
+        textButton24.Position = UDim2.new(1, -46, 0.5, -12)
+        Color3.fromRGB(180, 40, 60)
+        textButton24.BackgroundColor3 = Color3.fromRGB(180, 40, 60)
+        textButton24.Text = "Delete"
+        Color3.fromRGB(255, 255, 255)
+        textButton24.TextColor3 = Color3.fromRGB(255, 255, 255)
+        textButton24.Font = Enum.Font.GothamBold
+        textButton24.TextSize = 8
+        local uICorner40 = Instance.new("UICorner", textButton24)
+        local new43 = UDim.new(0, 4)
+        uICorner40.CornerRadius = new43
+        textButton23.MouseButton1Click:Connect(function(...)x60bd5ba7d3f0)
+            UDim2.new(textButton23.Size.X.Scale, (textButton23.Size.X.Offset-3), textButton23.Size.Y.Scale, (textButton23.Size.Y.Offset-3))
+            local humanoid5 = Character:FindFirstChildOfClass("Humanoid")
+            local children19 = Character:GetChildren()
+            local buildRigFromAttachments3 = humanoid5:BuildRigFromAttachments()
+            worldModel:ClearAllChildren()
+            Character.Archivable = true
+            Character:Clone()
+            clone.Parent = worldModel
+            local HumanoidRootPart6 = clone:FindFirstChild("HumanoidRootPart")
+            Vector3.new(0, 0.4, 5)
+            CFrame.new((HumanoidRootPart6.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart6.Position)
+            camera.CFrame = CFrame.new((HumanoidRootPart6.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart6.Position)
+            RunService.RenderStepped:Connect(function(...)x60bd5ba58ae0)
+                CFrame.new(HumanoidRootPart6.Position)
+                CFrame.Angles(0, (0+(arg1*0.5)), 0)
+                HumanoidRootPart6.CFrame = (CFrame.new(HumanoidRootPart6.Position)*CFrame.Angles(0, (0+(arg1*0.5)), 0))
+            end
+        end
+        textButton24.MouseButton1Click:Connect(function(...)x60bd5b9a66a0)
+            UDim2.new(textButton24.Size.X.Scale, (textButton24.Size.X.Offset-3), textButton24.Size.Y.Scale, (textButton24.Size.Y.Offset-3))
+            local children20 = scrollingFrame2:GetChildren()
+            local isA16 = v1:IsA("Frame")
+            v1:Destroy()
+            local textButton25 = Instance.new("TextButton", scrollingFrame2)
+            UDim2.new(1, -10, 0, 32)
+            textButton25.Size = UDim2.new(1, -10, 0, 32)
+            Color3.fromRGB(124, 50, 255)
+            textButton25.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+            textButton25.Text = "+ Save Current Avatar"
+            Color3.fromRGB(255, 255, 255)
+            textButton25.TextColor3 = Color3.fromRGB(255, 255, 255)
+            textButton25.Font = Enum.Font.GothamBold
+            textButton25.TextSize = 9
+            local uICorner41 = Instance.new("UICorner", textButton25)
+            local new44 = UDim.new(0, 6)
+            uICorner41.CornerRadius = new44
+            textButton25.MouseButton1Click:Connect(function(...)x60bd5bb01380)
+                UDim2.new(textButton25.Size.X.Scale, (textButton25.Size.X.Offset-3), textButton25.Size.Y.Scale, (textButton25.Size.Y.Offset-3))
+                textButton17.Text = ""
+                uICorner29.Visible = true
+                local captureFocus3 = textButton17:CaptureFocus()
+            end
+        end
+    end
+end
+task.wait(0.1)
+UDim2.new(0, 444, 0, 0)
+scrollingFrame.CanvasSize = UDim2.new(0, 444, 0, 0)
+textBox.FocusLost:Connect(function(...)x60bd5b9b5cf0)
+    uICorner29.Visible = false
+    local children21 = scrollingFrame2:GetChildren()
+    local isA17 = v1:IsA("Frame")
+    v1:Destroy()
+    local textButton26 = Instance.new("TextButton", scrollingFrame2)
+    UDim2.new(1, -10, 0, 32)
+    textButton26.Size = UDim2.new(1, -10, 0, 32)
+    Color3.fromRGB(124, 50, 255)
+    textButton26.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+    textButton26.Text = "+ Save Current Avatar"
+    Color3.fromRGB(255, 255, 255)
+    textButton26.TextColor3 = Color3.fromRGB(255, 255, 255)
+    textButton26.Font = Enum.Font.GothamBold
+    textButton26.TextSize = 9
+    local uICorner42 = Instance.new("UICorner", textButton26)
+    local new45 = UDim.new(0, 6)
+    uICorner42.CornerRadius = new45
+    textButton26.MouseButton1Click:Connect(function(...)x60bd5b980f20)
+        UDim2.new(textButton26.Size.X.Scale, (textButton26.Size.X.Offset-3), textButton26.Size.Y.Scale, (textButton26.Size.Y.Offset-3))
+        textButton17.Text = ""
+        uICorner29.Visible = true
+        local captureFocus4 = textButton17:CaptureFocus()
+    end
+end
+textButton7.MouseButton1Click:Connect(function(...)x60bd5ba0ac00)
+    UDim2.new(textButton7.Size.X.Scale, (textButton7.Size.X.Offset-3), textButton7.Size.Y.Scale, (textButton7.Size.Y.Offset-3))
+    local humanoid6 = Character:FindFirstChildOfClass("Humanoid")
+    local children22 = Character:GetChildren()
+    local isA18 = v1:IsA("Shirt")
+    v1:Destroy()
+    worldModel:ClearAllChildren()
+    Character.Archivable = true
+    Character:Clone()
+    clone.Parent = worldModel
+    local HumanoidRootPart7 = clone:FindFirstChild("HumanoidRootPart")
+    Vector3.new(0, 0.4, 5)
+    CFrame.new((HumanoidRootPart7.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart7.Position)
+    camera.CFrame = CFrame.new((HumanoidRootPart7.Position+Vector3.new(0, 0.4, 5)), HumanoidRootPart7.Position)
+    RunService.RenderStepped:Connect(function(...)x60bd5bb627b0)
+        CFrame.new(HumanoidRootPart7.Position)
+        CFrame.Angles(0, (0+(arg1*0.5)), 0)
+        HumanoidRootPart7.CFrame = (CFrame.new(HumanoidRootPart7.Position)*CFrame.Angles(0, (0+(arg1*0.5)), 0))
+    end
+end
+uICorner29.Visible = false
+local children23 = scrollingFrame2:GetChildren()
+local isA19 = v1:IsA("Frame")
+v1:Destroy()
+local textButton27 = Instance.new("TextButton", scrollingFrame2)
+UDim2.new(1, -10, 0, 32)
+textButton27.Size = UDim2.new(1, -10, 0, 32)
+Color3.fromRGB(124, 50, 255)
+textButton27.BackgroundColor3 = Color3.fromRGB(124, 50, 255)
+textButton27.Text = "+ Save Current Avatar"
+Color3.fromRGB(255, 255, 255)
+textButton27.TextColor3 = Color3.fromRGB(255, 255, 255)
+textButton27.Font = Enum.Font.GothamBold
+textButton27.TextSize = 9
+local uICorner43 = Instance.new("UICorner", textButton27)
+local new46 = UDim.new(0, 6)
+uICorner43.CornerRadius = new46
+textButton27.MouseButton1Click:Connect(function(...)x60bd5ba7d510)
+    UDim2.new(textButton27.Size.X.Scale, (textButton27.Size.X.Offset-3), textButton27.Size.Y.Scale, (textButton27.Size.Y.Offset-3))
+    textButton17.Text = ""
+    uICorner29.Visible = true
+    local captureFocus5 = textButton17:CaptureFocus()
+end
